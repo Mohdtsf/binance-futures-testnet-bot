@@ -1,0 +1,40 @@
+# Environment variables (NEVER commit real keys)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Logs (keep .gitkeep, ignore actual logs)
+logs/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+
+# SQLite database
+*.db
+
+# Planning docs (not part of deliverable)
+trading-bot-prd-and-plan.md
+antigravity-master-prompt.md

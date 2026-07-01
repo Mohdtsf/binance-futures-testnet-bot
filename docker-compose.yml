@@ -1,0 +1,22 @@
+version: "3.8"
+
+services:
+  trading-bot:
+    build: .
+    env_file: .env
+    volumes:
+      - ./logs:/app/logs
+    # Override entrypoint for specific commands:
+    #   docker compose run trading-bot order --symbol BTCUSDT --side BUY --type MARKET --quantity 0.01
+    stdin_open: true
+    tty: true
+
+  # Optional: run Streamlit dashboard
+  dashboard:
+    build: .
+    env_file: .env
+    volumes:
+      - ./logs:/app/logs
+    ports:
+      - "8501:8501"
+    entrypoint: ["streamlit", "run", "ui/app.py", "--server.address", "0.0.0.0"]

@@ -1,0 +1,16 @@
+# Core
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# CLI framework
+typer[all]>=0.12.0
+
+# Enhanced CLI UX
+rich>=13.7.0
+questionary>=2.0.0
+
+# Lightweight Web UI
+streamlit>=1.35.0
+
+# Testing
+pytest>=8.0.0
